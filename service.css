@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 20px;
+    margin-left: 30px;
+}
+
+.header img {
+    height: 60px;
+    z-index: 1;
+}
+
+.header a {
+    cursor: pointer;
+    transition: 0.5s;
+    text-decoration: none;
+    color: white;
+    z-index: 1;
+}
+
+.header a:hover {
+    color: #c51111;
+    font-size: 17px;
+}
+
+.mascara {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    position: fixed;
+    top: 0;
+}
+
+video {
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.caixa-video {
+    position: fixed;
+    z-index: -1;
+    top: 0;
+    left: 0;
+}
+
+.caixa-principal1 {
+    display: flex;
+    width: 55%;
+    margin-left: 110px;
+    margin-top: 80px;
+    font-size: 18px;
+}
+
+@media (max-width: 768px) {
+    p {
+        text-align: center;
+        height: 100px;
+        width: 800px;
+        font-size: 13px;
+        margin-left: -100px;
+        margin-right: -78px;
+    }
+
+    video {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    }
+}

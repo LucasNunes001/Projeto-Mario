@@ -1,0 +1,326 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo {
+    height: 160px;
+}
+
+p {
+    margin-top: 8px;
+    width: 600px;
+}
+
+.destaque {
+    color: #7cf875;
+    font-size: 18px;
+}
+
+button {
+    color: white;
+    background-color: #c51111;
+    border-radius: 5px;
+    border: none;
+    width: 200px;
+    height: 50px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-top: 40px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #8d1616;
+    width: 204px;
+    height: 54px;
+}
+
+.mario-luigi {
+    height: 350px;
+    margin-right: 20px;
+}
+
+body {
+    height: 100vh;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+.caixa-mae {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px;
+    height: 100vh;
+    margin-left: 20px;
+    margin-top: 35px;
+    
+}
+
+.caixa-principal {
+    width: 45%;
+}
+
+.caixa-video {
+    position: fixed;
+    z-index: -1;
+    top: 0;
+    left: 0;
+}
+
+video {
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    position: fixed;
+}
+
+.mascara {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    position: fixed;
+    top: 0;
+}
+
+.link-whats img {
+    height: 60px;
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    transition: 0.2s;
+}
+
+.link-whats img:hover {
+    height: 65px;
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 20px;
+    margin-left: 30px;
+}
+
+.header img {
+    height: 60px;
+}
+
+.header a {
+    cursor: pointer;
+    transition: 0.5s;
+    text-decoration: none;
+    color: white;
+}
+
+.header a:hover {
+    color: #c51111;
+    font-size: 17px;
+}
+
+.formulario {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 50px;
+    left: 50px;
+    padding: 20px;
+    border-radius: 5px;
+    gap: 15px;
+    top: 23%;
+    left: -400px;
+    transition: left 1s ease-in-out;
+}
+
+input {
+    height: 35px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    padding-left: 10px;
+    outline-color: #18d80f;
+}
+
+textarea {
+    padding-left: 10px;
+    width: 270px;
+    height: 100px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline-color: #18d80f;
+}
+
+.mascara-formulario {
+    visibility: hidden;
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    transition: visibility 1s ease-in-out;
+}
+
+
+/* ============================================================= */
+/* ======================== RESPONSIVIDADE ===================== */
+/* ============================================================= */
+
+/* TABLETS */
+@media (max-width: 1024px) {
+    .caixa-mae {
+        flex-direction: column;
+        padding: 60px 30px;
+        text-align: center;
+        gap: 40px;
+        height: auto;
+    }
+
+    .caixa-principal {
+        width: 100%;
+    }
+
+    p {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .mario-luigi {
+        height: 260px;
+    }
+
+    .logo {
+        height: 120px;
+    }
+
+    button {
+        width: 200px;
+        height: 50px;
+    }
+
+    .formulario {
+        left: -400px;
+    }
+
+    video {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    }
+   
+}
+
+/* CELULARES */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        padding: 20px;
+        background: rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(6px);
+        border-radius: 0 0 15px 15px;
+    }
+
+    .header a {
+        font-size: 14px;
+    }
+
+    .caixa-mae {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+        margin-top: 100px;
+        gap: 25px;
+    }
+
+    .logo {
+        height: 100px;
+    }
+
+    p {
+        width: 100%;
+        font-size: 15px;
+        line-height: 1.7;
+        margin-top: 10px;
+    }
+
+    .mario-luigi {
+        height: 200px;
+    }
+
+    button {
+        width: 180px;
+        height: 45px;
+        font-size: 14px;
+    }
+
+    .link-whats img {
+        height: 55px;
+        right: 15px;
+        bottom: 15px;
+    }
+    
+    .formulario {
+        left: -400px;
+    }
+
+    video {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    }
+
+}
+
+/* CELULARES PEQUENOS */
+@media (max-width: 480px) {
+    .header img {
+        height: 45px;
+    }
+
+    .header a {
+        font-size: 13px;
+    }
+
+    .caixa-mae {
+        padding: 20px 15px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    .mario-luigi {
+        height: 160px;
+    }
+
+    .logo {
+        height: 85px;
+    }
+
+    button {
+        width: 160px;
+        height: 40px;
+        font-size: 12px;
+    }
+
+    .formulario {
+        width: 90%;
+        top: 30%;
+        left: -400px;
+    }
+
+   video {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    }
+}
+
